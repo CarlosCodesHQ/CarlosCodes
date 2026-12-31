@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./Project-banner.png.jpeg" width="100%" alt="Carlos Codes Banner">
+</p>
 💻 Carlos Codes
 
 AI Builder | Vibe Coder | Aspiring Software Developer 🇬🇭
