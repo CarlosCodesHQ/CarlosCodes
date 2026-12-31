@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./Project-banner.png.jpeg" width="100%" alt="Carlos Codes Banner">
+  <img src="https://raw.githubusercontent.com/CarlosCodesHQ/CarlosCodes/main/project-banner.png.jpeg" width="100%" alt="Carlos Codes Banner">
 </p>
 💻 Carlos Codes
 
